@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Janelle Kate S. Noque | Flight Nurse</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-[#4f83c2] via-[#6fa8dc] to-[#8fb9e8] min-h-screen text-white">
+
+  <!-- Header / Hero -->
+    <!-- Creative Hero / Home -->
+  <header class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1529070538774-1843cb3265df')] bg-cover bg-center opacity-20"></div>
+    <div class="relative max-w-7xl mx-auto px-6 py-24">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+
+        <!-- Text -->
+        <div>
+          <span class="inline-block mb-4 px-4 py-1 rounded-full bg-white/20 text-sm tracking-wide">AeroCare · Flight Nurse</span>
+          <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-4">
+            Janelle Kate <br /> <span class="text-sky-200">S. Noque</span>
+          </h1>
+          <p class="text-xl text-slate-100 mb-6 max-w-xl">
+            Delivering compassionate, life-saving care beyond hospital walls — where medicine meets aviation.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="#" class="px-6 py-3 bg-white text-[#4f83c2] font-semibold rounded-full shadow-lg hover:scale-105 transition">View Profile</a>
+            <a href="#contact" class="px-6 py-3 border border-white/70 rounded-full hover:bg-white/10 transition">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Image + Floating Cards -->
+        <div class="relative flex justify-center">
+          <div class="w-60 h-60 md:w-72 md:h-72 rounded-full border-4 border-white/80 shadow-2xl overflow-hidden bg-slate-200 z-10">
+            <img src="https://via.placeholder.com/300x300.png?text=Profile+Photo" alt="Profile" class="w-full h-full object-cover" />
+          </div>
+
+          <!-- Floating Cards -->
+          <div class="absolute -top-6 -left-6 bg-white/15 backdrop-blur-lg p-4 rounded-2xl shadow-lg">
+            ✈️ Critical Care
+          </div>
+          <div class="absolute bottom-0 -right-6 bg-white/15 backdrop-blur-lg p-4 rounded-2xl shadow-lg">
+            ❤️ Patient First
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 pb-20">
+    <div class="bg-white/10 backdrop-blur-lg rounded-3xl shadow-xl p-6">
+
+      <!-- Tab Buttons -->
+      <div class="flex flex-wrap gap-3 mb-6">
+        <button class="tab-btn active" data-tab="about">About Me</button>
+        <button class="tab-btn" data-tab="services">Services</button>
+        <button class="tab-btn" data-tab="experience">Experience</button>
+        <button class="tab-btn" data-tab="contact">Contact</button>
+      </div>
+
+      <!-- Tab Content -->
+      <div id="about" class="tab-content">
+        <h2 class="text-2xl font-semibold mb-3">About Me</h2>
+        <p class="text-slate-100 leading-relaxed">
+          I am <strong>Janelle Kate S. Noque</strong>, a professional <strong>Flight Nurse</strong> at <strong>AeroCare</strong>. I specialize in providing advanced nursing care during air medical transport, ensuring patient safety, comfort, and stability in critical situations.
+        </p>
+      </div>
+
+      <div id="services" class="tab-content hidden">
+        <h2 class="text-2xl font-semibold mb-3">Services</h2>
+        <ul class="list-disc list-inside text-slate-100 space-y-2">
+          <li>Emergency air medical transport</li>
+          <li>Critical care nursing</li>
+          <li>Patient stabilization and monitoring</li>
+          <li>In-flight medical procedures</li>
+        </ul>
+      </div>
+
+      <div id="experience" class="tab-content hidden">
+        <h2 class="text-2xl font-semibold mb-3">Experience</h2>
+        <p class="text-slate-100 leading-relaxed">
+          Experience in hospital-based critical care nursing, emergency response, and specialized flight nursing operations with AeroCare.
+        </p>
+      </div>
+
+      <div id="contact" class="tab-content hidden">
+        <h2 class="text-2xl font-semibold mb-3">Contact</h2>
+        <div class="grid sm:grid-cols-2 gap-4 text-slate-100">
+          <div class="bg-white/10 p-4 rounded-xl">📞 0910 141 9115</div>
+          <div class="bg-white/10 p-4 rounded-xl">📧 noquejanellekate14@gmail.com</div>
+          <div class="bg-white/10 p-4 rounded-xl sm:col-span-2">📍 General Santos City</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Stats Section -->
+  <section class="max-w-7xl mx-auto px-6 py-16">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      <div class="bg-white/15 backdrop-blur-lg p-6 rounded-2xl text-center shadow-lg">
+        <h3 class="text-3xl font-bold">100+</h3>
+        <p class="text-slate-100">Flight Hours</p>
+      </div>
+      <div class="bg-white/15 backdrop-blur-lg p-6 rounded-2xl text-center shadow-lg">
+        <h3 class="text-3xl font-bold">300+</h3>
+        <p class="text-slate-100">Patients Assisted</p>
+      </div>
+      <div class="bg-white/15 backdrop-blur-lg p-6 rounded-2xl text-center shadow-lg">
+        <h3 class="text-3xl font-bold">5+</h3>
+        <p class="text-slate-100">Certifications</p>
+      </div>
+      <div class="bg-white/15 backdrop-blur-lg p-6 rounded-2xl text-center shadow-lg">
+        <h3 class="text-3xl font-bold">24/7</h3>
+        <p class="text-slate-100">Emergency Ready</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Preview -->
+  <section class="max-w-7xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Behind the Uniform</h2>
+        <p class="text-slate-100 leading-relaxed mb-6">A flight nurse who thrives in high-pressure environments, blending clinical expertise, empathy, and aviation medicine to ensure every patient receives the highest level of care — even miles above ground.</p>
+      </div>
+      <div class="bg-white/15 backdrop-blur-lg p-8 rounded-3xl shadow-xl">
+        <ul class="space-y-3">
+          <li>✈️ Air Medical Transport Specialist</li>
+          <li>❤️ Patient-centered Critical Care</li>
+          <li>🚑 Emergency & Trauma Response</li>
+          <li>🩺 Advanced Life Support</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-center mb-10">What I Do</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
+      <div class="bg-white/15 backdrop-blur-lg p-6 rounded-2xl shadow-lg text-center">🚁 Emergency Air Transport</div>
+      <div class="bg-white/15 backdrop-blur-lg p-6 rounded-2xl shadow-lg text-center">🏥 ICU-Level Care</div>
+      <div class="bg-white/15 backdrop-blur-lg p-6 rounded-2xl shadow-lg text-center">❤️ Patient Stabilization</div>
+      <div class="bg-white/15 backdrop-blur-lg p-6 rounded-2xl shadow-lg text-center">⚡ Rapid Response</div>
+    </div>
+  </section>
+
+  <!-- Experience Timeline -->
+  <section class="max-w-7xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-center mb-10">Career Journey</h2>
+    <div class="relative border-l-4 border-white/40 pl-8 space-y-8 max-w-2xl mx-auto">
+      <div>
+        <h3 class="text-xl font-semibold">2021 — Staff Nurse</h3>
+        <p class="text-slate-100">Clinical foundation in bedside nursing and patient care.</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold">2023 — ICU Nurse</h3>
+        <p class="text-slate-100">Advanced critical care and emergency response.</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold">2025 — Flight Nurse · AeroCare</h3>
+        <p class="text-slate-100">Specialized in air medical transport and aviation nursing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call To Action -->
+  <section class="max-w-7xl mx-auto px-6 py-20">
+    <div class="bg-white/15 backdrop-blur-lg p-12 rounded-3xl shadow-2xl text-center">
+      <h2 class="text-4xl font-bold mb-4">Ready to Work With a Flight Nurse You Can Trust?</h2>
+      <p class="text-slate-100 mb-8">Let’s connect and make a difference — one flight, one life at a time.</p>
+      <a href="#contact" class="px-8 py-4 bg-white text-[#4f83c2] font-semibold rounded-full shadow-lg hover:scale-105 transition">Contact Me</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center text-slate-100 pb-6">
+    <p>© 2026 AeroCare · Designed for Janelle Kate S. Noque</p>
+  </footer>
+
+  <!-- Styles -->
+  <style>
+    .tab-btn {
+      padding: 0.6rem 1.2rem;
+      border-radius: 9999px;
+      background: rgba(255,255,255,0.15);
+      color: white;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+    .tab-btn:hover { background: rgba(255,255,255,0.25); }
+    .tab-btn.active { background: white; color: #4f83c2; }
+  </style>
+
+  <!-- Script -->
+  <script>
+    const buttons = document.querySelectorAll('.tab-btn');
+    const contents = document.querySelectorAll('.tab-content');
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        contents.forEach(c => c.classList.add('hidden'));
+
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.remove('hidden');
+      });
+    });
+  </script>
+
+</body>
+</html>
